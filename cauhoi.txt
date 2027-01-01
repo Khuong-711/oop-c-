@@ -1,7 +1,0 @@
-TN|C1|Tinh chat nao che giau du lieu?|2|Ke thua|Dong goi|Da hinh|Nap chong|b
-TN|C2|Tu khoa khai bao ham ao?|2|static|const|virtual|friend|c
-DS|C3|Lop truu tuong tao duoc doi tuong.|1|s
-DS|C4|Constructor khong co kieu tra ve.|1|d
-DK|C5|Ham huy lop cha nen la ham ___.|2|ao;virtual
-DK|C6|Tu khoa ghi de ham ao: ___|2|override
-TN|C7|A+B = ?|1|C|D|E|F|a
